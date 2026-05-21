@@ -1,0 +1,15 @@
+.DS_Store
+.idea/
+.gradle/
+.kotlin/
+build/
+out/
+local.properties
+*.iml
+
+.env
+.env.*
+!/.env.example
+
+android-app/build/
+backend/build/

@@ -1,0 +1,42 @@
+server:
+  port: ${PORT:8080}
+
+spring:
+  application:
+    name: quantcheck-api
+  datasource:
+    url: ${DATABASE_URL:jdbc:postgresql://localhost:5432/quantcheck}
+    username: ${DATABASE_USER:quantcheck}
+    password: ${DATABASE_PASSWORD:quantcheck}
+    hikari:
+      maximum-pool-size: ${DB_POOL_SIZE:10}
+  flyway:
+    enabled: true
+  jackson:
+    property-naming-strategy: SNAKE_CASE
+    default-property-inclusion: non_null
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      probes:
+        enabled: true
+
+quantcheck:
+  jwt-secret: ${JWT_SECRET:dev-secret-dev-secret-dev-secret-dev-secret}
+  access-token-minutes: ${ACCESS_TOKEN_MINUTES:30}
+  refresh-token-days: ${REFRESH_TOKEN_DAYS:14}
+  google:
+    web-client-id: ${GOOGLE_WEB_CLIENT_ID:1043079409114-gpmn3hmpik462ommf2h4lgbhae52f84c.apps.googleusercontent.com}
+  kakao:
+    app-id: ${KAKAO_APP_ID:1454440}
+  mail:
+    resend-api-key: ${RESEND_API_KEY:}
+    from: ${MAIL_FROM:onboarding@resend.dev}
+  market-data:
+    provider: yahoo
+    stooq-base-url: ${STOOQ_BASE_URL:https://stooq.com/q/d/l/}
