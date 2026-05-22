@@ -4,6 +4,7 @@ Kotlin Spring Boot 기반 QuantCheck API 서버입니다. Android 앱에서 전�
 
 ## 배포 주소
 
+- 프로젝트 정리: [PROJECT_SUMMARY.md](PROJECT_SUMMARY.md)
 - Cloud Run: https://quantcheck-api-salmhueoba-du.a.run.app
 - API base URL: https://quantcheck-api-salmhueoba-du.a.run.app/api/v1/
 - 개인정보처리방침: https://quantcheck-api-salmhueoba-du.a.run.app/legal/privacy
